@@ -1,4 +1,4 @@
-FROM node:lts-alpine3.22
+FROM node:lts-alpine
 COPY graphserver.js .
 COPY package.json .
 COPY UScities.json .
