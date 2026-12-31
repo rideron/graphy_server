@@ -1,4 +1,4 @@
-FROM node:hydrogen-alpine
+FROM node:lts-alpine
 COPY graphserver.js .
 COPY package.json .
 COPY UScities.json .
